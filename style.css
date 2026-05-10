@@ -1,0 +1,89 @@
+/* Reset Dasar */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(0, 44, 94);
+    background: linear-gradient(45deg, #b94549, #24516b, #eed3e6);
+    animation: gradientMove 5s infinite ease-in-out;
+}
+
+/* Header */
+header {
+    background-color: #3c00ff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigasi */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #34495e;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Layout Utama dengan Flexbox */
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+article {
+    flex: 3;
+    background-color: #eed3e6;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+aside {
+    flex: 1;
+    color: rgb(0, 44, 94);
+    background: linear-gradient(45deg, #b94549, #24516b, #eed3e6);
+    animation: gradientMove 5s infinite ease-in-out;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+@keyframes gradientMove{
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+aside img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Responsif untuk layar HP */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}

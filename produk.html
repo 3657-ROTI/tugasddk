@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marketplace Novel</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>My Produk</h1>
+    </header>
+
+    <nav>
+          <a href="index.html">Beranda</a>
+          <a href="index3.html">kontak</a>
+    </nav>
+
+    <div class="produk-container">
+        <h2>Daftar Novel</h2>
+        <div class="grid-produk" id="daftar-produk">
+            </div>
+    </div>
+
+    <div class="keranjang-container">
+        <h2>Keranjang Belanja</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Item</th>
+                    <th>Qty</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody id="isi-keranjang">
+                </tbody>
+        </table>
+
+        <div class="total-section">
+            <div class="baris-total">
+                <span>Total:</span>
+                <span id="teks-total">Rp 0</span>
+            </div>
+            <div class="baris-total">
+                <span>Diskon (10% jika > 100rb):</span>
+                <span id="teks-diskon">Rp 0</span>
+            </div>
+            <div class="baris-total grand-total">
+                <span>Grand Total:</span>
+                <span id="teks-grand-total">Rp 0</span>
+            </div>
+            <button class="btn-checkout" onclick="tampilkanStruk()">Cetak Struk & Bayar</button>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-struk">
+        <div class="struk">
+            <h3>Novel Serba Ada</h3>
+            <p style="text-align: center; font-size: 12px;" id="tanggal-struk"></p>
+            <div class="garis"></div>
+            <div id="isi-struk"></div>
+            <div class="garis"></div>
+            <div class="struk-item">
+                <span>Total</span>
+                <span id="struk-total"></span>
+            </div>
+            <div class="struk-item">
+                <span>Diskon</span>
+                <span id="struk-diskon"></span>
+            </div>
+            <div class="struk-item" style="font-weight: bold; font-size: 16px; margin-top: 10px;">
+                <span>Grand Total</span>
+                <span id="struk-grand-total"></span>
+            </div>
+            <div class="garis"></div>
+            <p style="text-align: center; font-size: 12px;">Terima kasih atas kunjungan Anda!</p>
+            <button class="btn-tutup" onclick="tutupStruk()">Tutup & Reset</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
